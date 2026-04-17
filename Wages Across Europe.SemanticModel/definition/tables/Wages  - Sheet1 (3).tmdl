@@ -1,0 +1,112 @@
+table 'Wages  - Sheet1 (3)'
+	lineageTag: 7c9ec79b-5b66-4a13-8ac3-f2cb092274fa
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: c654d873-083c-435f-8866-17acb39f838d
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: de6f0612-8b62-447f-ab52-2c4bf7b8a5f5
+			defaultHierarchy: LocalDateTable_8f31e5d6-0f9b-4897-9458-a72fec3fd545.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Belgium
+		dataType: int64
+		formatString: 0
+		lineageTag: cc5f0512-6ecb-49f7-890f-d513d5139408
+		summarizeBy: sum
+		sourceColumn: Belgium
+
+		annotation SummarizationSetBy = Automatic
+
+	column Czechia
+		dataType: int64
+		formatString: 0
+		lineageTag: b969be77-8299-4621-b420-adca35039017
+		summarizeBy: sum
+		sourceColumn: Czechia
+
+		annotation SummarizationSetBy = Automatic
+
+	column Germany
+		dataType: int64
+		formatString: 0
+		lineageTag: aec6c879-f5e1-4e9e-8257-967fa8978eff
+		summarizeBy: sum
+		sourceColumn: Germany
+
+		annotation SummarizationSetBy = Automatic
+
+	column Spain
+		dataType: int64
+		formatString: 0
+		lineageTag: 1f00e5a4-8a11-45a0-9712-6189ab719360
+		summarizeBy: sum
+		sourceColumn: Spain
+
+		annotation SummarizationSetBy = Automatic
+
+	column France
+		dataType: int64
+		formatString: 0
+		lineageTag: e0b608d4-b74b-482b-8295-df6881f8939f
+		summarizeBy: sum
+		sourceColumn: France
+
+		annotation SummarizationSetBy = Automatic
+
+	column Luxembourg
+		dataType: int64
+		formatString: 0
+		lineageTag: 8869079d-e7a6-4053-981c-d085bc6485fb
+		summarizeBy: sum
+		sourceColumn: Luxembourg
+
+		annotation SummarizationSetBy = Automatic
+
+	column Netherlands
+		dataType: int64
+		formatString: 0
+		lineageTag: 94130b37-dc17-438f-8f55-997b4549ef19
+		summarizeBy: sum
+		sourceColumn: Netherlands
+
+		annotation SummarizationSetBy = Automatic
+
+	column Poland
+		dataType: int64
+		formatString: 0
+		lineageTag: 2657a8b2-6d2e-4f7b-9f5f-79fa379316d7
+		summarizeBy: sum
+		sourceColumn: Poland
+
+		annotation SummarizationSetBy = Automatic
+
+	column Portugal
+		dataType: int64
+		formatString: 0
+		lineageTag: ddba216f-b87d-41ae-a188-0aba5f2e6d45
+		summarizeBy: sum
+		sourceColumn: Portugal
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Wages  - Sheet1 (3)' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Uer\Downloads\Wages  - Sheet1 (2).csv"),[Delimiter=",", Columns=10, Encoding=1250, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Date", type date}, {"Belgium", Int64.Type}, {"Czechia", Int64.Type}, {"Germany", Int64.Type}, {"Spain", Int64.Type}, {"France", Int64.Type}, {"Luxembourg", Int64.Type}, {"Netherlands", Int64.Type}, {"Poland", Int64.Type}, {"Portugal", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

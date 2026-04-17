@@ -1,0 +1,340 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "be3751d70507d186a879",
+  "position": {
+    "x": 0,
+    "y": 440.25477707006371,
+    "z": 2000,
+    "height": 279.23566878980893,
+    "width": 1257.5796178343949,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "Wages  - Sheet1 (3)"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "Date"
+                        }
+                      },
+                      "Hierarchy": "Date Hierarchy"
+                    }
+                  },
+                  "Level": "Year"
+                }
+              },
+              "queryRef": "Wages  - Sheet1 (3).Date.Variation.Date Hierarchy.Year",
+              "nativeQueryRef": "Date Year",
+              "active": true
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "Wages  - Sheet1 (3)"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "Date"
+                        }
+                      },
+                      "Hierarchy": "Date Hierarchy"
+                    }
+                  },
+                  "Level": "Quarter"
+                }
+              },
+              "queryRef": "Wages  - Sheet1 (3).Date.Variation.Date Hierarchy.Quarter",
+              "nativeQueryRef": "Date Quarter",
+              "active": false
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "Wages  - Sheet1 (3)"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "Date"
+                        }
+                      },
+                      "Hierarchy": "Date Hierarchy"
+                    }
+                  },
+                  "Level": "Month"
+                }
+              },
+              "queryRef": "Wages  - Sheet1 (3).Date.Variation.Date Hierarchy.Month",
+              "nativeQueryRef": "Date Month",
+              "active": false
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "Wages  - Sheet1 (3)"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "Date"
+                        }
+                      },
+                      "Hierarchy": "Date Hierarchy"
+                    }
+                  },
+                  "Level": "Day"
+                }
+              },
+              "queryRef": "Wages  - Sheet1 (3).Date.Variation.Date Hierarchy.Day",
+              "nativeQueryRef": "Date Day",
+              "active": false
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Wages  - Sheet1 (3)"
+                        }
+                      },
+                      "Property": "Belgium"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Sum(Wages  - Sheet1 (3).Belgium)",
+              "nativeQueryRef": "Average of Belgium"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Wages  - Sheet1 (3)"
+                        }
+                      },
+                      "Property": "Czechia"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Sum(Wages  - Sheet1 (3).Czechia)",
+              "nativeQueryRef": "Average of Czechia"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Wages  - Sheet1 (3)"
+                        }
+                      },
+                      "Property": "France"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Sum(Wages  - Sheet1 (3).France)",
+              "nativeQueryRef": "Average of France"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Wages  - Sheet1 (3)"
+                        }
+                      },
+                      "Property": "Germany"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Sum(Wages  - Sheet1 (3).Germany)",
+              "nativeQueryRef": "Average of Germany"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Wages  - Sheet1 (3)"
+                        }
+                      },
+                      "Property": "Luxembourg"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Sum(Wages  - Sheet1 (3).Luxembourg)",
+              "nativeQueryRef": "Average of Luxembourg"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Wages  - Sheet1 (3)"
+                        }
+                      },
+                      "Property": "Netherlands"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Sum(Wages  - Sheet1 (3).Netherlands)",
+              "nativeQueryRef": "Average of Netherlands"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Wages  - Sheet1 (3)"
+                        }
+                      },
+                      "Property": "Poland"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Sum(Wages  - Sheet1 (3).Poland)",
+              "nativeQueryRef": "Average of Poland"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Wages  - Sheet1 (3)"
+                        }
+                      },
+                      "Property": "Portugal"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Sum(Wages  - Sheet1 (3).Portugal)",
+              "nativeQueryRef": "Average of Portugal"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Wages  - Sheet1 (3)"
+                        }
+                      },
+                      "Property": "Spain"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Sum(Wages  - Sheet1 (3).Spain)",
+              "nativeQueryRef": "Average of Spain"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "labelPosition": {
+              "expr": {
+                "Literal": {
+                  "Value": "'InsideCenter'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

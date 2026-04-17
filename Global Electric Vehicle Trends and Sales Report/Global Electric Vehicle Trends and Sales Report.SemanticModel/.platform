@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Global Electric Vehicle Trends and Sales Report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f9fa576e-d1c0-4002-865b-d7a55d715931"
+  }
+}

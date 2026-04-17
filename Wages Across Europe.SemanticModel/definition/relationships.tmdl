@@ -1,0 +1,10 @@
+relationship d65c5d78-f5d2-49d6-9571-d41c3bd5c4e5
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Wages  - Sheet1 (2)'.Date
+	toColumn: LocalDateTable_7cc2b257-ea49-4743-bfec-7cd5accd5c4a.Date
+
+relationship de6f0612-8b62-447f-ab52-2c4bf7b8a5f5
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Wages  - Sheet1 (3)'.Date
+	toColumn: LocalDateTable_8f31e5d6-0f9b-4897-9458-a72fec3fd545.Date
+

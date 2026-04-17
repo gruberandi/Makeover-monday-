@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Wages Across Europe"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ea54fe3b-6db4-4d36-b5f6-c1109983661e"
+  }
+}

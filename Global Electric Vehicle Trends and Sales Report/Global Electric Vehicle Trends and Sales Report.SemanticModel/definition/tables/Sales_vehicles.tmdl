@@ -1,0 +1,138 @@
+table Sales_vehicles
+	lineageTag: ddde6f80-f125-4648-81e6-4a4902c2b823
+
+	measure 'Vehicle Sales' = ```
+			
+			CALCULATE(
+			    SUM(Sales_vehicles[value]),
+			    Sales_vehicles[unit] = "Vehicles",
+			    Sales_vehicles[parameter] = "EV sales"
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 7c32e6f2-bfac-427c-a754-e69286cad4ca
+
+	measure 'Oil displacement' = ```
+			
+			CALCULATE(
+			    AVERAGE(Sales_vehicles[value]),
+			    Sales_vehicles[unit] = "Oil displacement, million lge",
+			    Sales_vehicles[parameter] = "Oil displacement, million lge"
+			)
+			
+			```
+		lineageTag: 16d51e78-dcf2-4d83-b00a-395861d0ca23
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'GWh value by Region' = ```
+			
+			CALCULATE(
+			    SUM(Sales_vehicles[value]),
+			    Sales_vehicles[unit] = "GWh",
+			    Sales_vehicles[parameter] = "Electricity demand"
+			)
+			
+			```
+		lineageTag: c5de65a7-4996-4cd1-ab63-97adb6162ea5
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Oil displacement in Milion barrels per day' = ```
+			
+			CALCULATE(
+			    SUM(Sales_vehicles[value]),
+			    Sales_vehicles[unit] = "Milion barrels per day",
+			    Sales_vehicles[parameter] = "Oil displacement Mbd"
+			)
+			
+			```
+		lineageTag: 7a69b815-4c54-4372-af96-f81db72fe3aa
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column region
+		dataType: string
+		lineageTag: bed87a25-839f-407f-bd57-e53731591d4f
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: b2bcd2f2-0e47-41d9-a1cc-f311aaecca29
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column parameter
+		dataType: string
+		lineageTag: ecd7447f-74a4-4c61-976c-eaa54b01c40c
+		summarizeBy: none
+		sourceColumn: parameter
+
+		annotation SummarizationSetBy = Automatic
+
+	column mode
+		dataType: string
+		lineageTag: b003d98b-8419-457f-90b4-ee0837b9f4fc
+		summarizeBy: none
+		sourceColumn: mode
+
+		annotation SummarizationSetBy = Automatic
+
+	column powertrain
+		dataType: string
+		lineageTag: 66d6963a-cae6-4ded-90f8-1917c696ad91
+		summarizeBy: none
+		sourceColumn: powertrain
+
+		annotation SummarizationSetBy = Automatic
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: e2867397-676e-46a4-8296-c9e22598b68f
+		summarizeBy: none
+		sourceColumn: year
+
+		changedProperty = DataType
+
+		annotation SummarizationSetBy = User
+
+	column unit
+		dataType: string
+		lineageTag: 53fecf81-65b1-4c7b-83b3-81e9d6f23776
+		summarizeBy: none
+		sourceColumn: unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column value
+		dataType: double
+		lineageTag: 24805ee9-b7ee-4f3c-bdfe-d26dfa57597f
+		summarizeBy: sum
+		sourceColumn: value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Sales_vehicles = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\Uer\Downloads\IEA-EV-dataEV salesHistoricalCars (1) (1).csv"),[Delimiter=",", Columns=8, Encoding=1250, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Replaced Value" = Table.ReplaceValue(#"Promoted Headers",".",",",Replacer.ReplaceText,{"value"}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Replaced Value",{{"value", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

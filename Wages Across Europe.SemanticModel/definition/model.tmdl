@@ -1,0 +1,22 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: hu-HU
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Wages  - Sheet1 (2)","Wages  - Sheet1 (3)"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'Wages  - Sheet1 (2)'
+ref table DateTableTemplate_5a6c6e86-41f5-499e-90f6-e46f430486f0
+ref table LocalDateTable_7cc2b257-ea49-4743-bfec-7cd5accd5c4a
+ref table 'Wages  - Sheet1 (3)'
+ref table LocalDateTable_8f31e5d6-0f9b-4897-9458-a72fec3fd545
+
+ref cultureInfo en-US
+
