@@ -1,0 +1,2282 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "lpi": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "lpi": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.category": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Category"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "category": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "type": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "lpi.LPI_final": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "LPI_final"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "LPI final": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "LPI_final": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "final": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "concluding": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "closing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "ultimate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "finishing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "absolute": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "lpi decider": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.451
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.CI_low": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "CI_low"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CI low": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CI_low": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.CI_high": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "CI_high"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CI high": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CI_high": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.change_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Change %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "change %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "change percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "change pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.current_LPI": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Current LPI"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "current LPI": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "latest lpi": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "contemporary lpi": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "present lpi": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "present day lpi": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.471
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.overall_Change_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "overall_Change %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "overall_Change %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "overall_change percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "overall_change pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Change %": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.trend": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Trend"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trend": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tendency": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "inclination": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "movement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "development": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "drift": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "leaning": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "vogue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "thing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "fad": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "fashion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.YoY_change_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "YoY Change %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "YoY change %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "yoy change percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "yoy change pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.worst_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Worst Year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "worst year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "worst yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.CI_range": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "CI Range"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "CI range": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ci variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ci series": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ci assortment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ci collection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ci gamut": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ci selection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "ci choice": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "ci array": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "ci kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "ci sort": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.total_changes": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Total Changes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total changes": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "changes": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate change": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall change": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "total vicissitudes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total variation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total vagary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total fluctuation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total deviation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "vicissitudes": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "variation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "vagary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.min_LPI": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Min LPI"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "min LPI": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "minimum lpi": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.total_decline_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Total Decline %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total decline %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "total decline percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "total decline pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "aggregate decline %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall decline %": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.min_LPI_theme": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Min LPI theme"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "min LPI theme": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "theme": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "LPI theme": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "minimum lpi theme": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "min lpi melody": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "min lpi leitmotif": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "lpi melody": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "lpi leitmotif": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "min lpi music": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "min lpi refrain": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "melody": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "leitmotif": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "lpi music": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.measure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Measure"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "measure": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "degree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "quota": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "extent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "portion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "ration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "size": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.KIPs_theme": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "KIPs Theme"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "KIPs theme": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "theme": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "kip melody": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "kip leitmotif": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "melody": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "leitmotif": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "kip music": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "kip refrain": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "music": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "refrain": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "kip topic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "kip idea": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.total_change_color": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Total Change Color"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total change color": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "color": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate change color": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "overall change color": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "total change hue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "total change tint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "total change shade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "total change dye": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "total change paint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "total change pigment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "hue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "tint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.change_color": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Change Color"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "change color": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "color": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "change hue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "hue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "change tint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "change shade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "change dye": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "change paint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "change pigment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "tint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "shade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "dye": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "lpi.trend_color": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "LPI",
+			          "ConceptualProperty": "Trend Color"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trend color": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "color": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "trend hue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "hue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "trend tint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "trend shade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "trend dye": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "trend paint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "trend pigment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "tint": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "shade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "dye": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "lpi_has_trend_color": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.trend_color": {
+			          "Target": {
+			            "Entity": "lpi.trend_color"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.trend_color"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_trend_color"
+			        }
+			      ]
+			    },
+			    "lpi_has_change_color": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.change_color": {
+			          "Target": {
+			            "Entity": "lpi.change_color"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.change_color"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_change_color"
+			        }
+			      ]
+			    },
+			    "lpi_has_total_change_color": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.total_change_color": {
+			          "Target": {
+			            "Entity": "lpi.total_change_color"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.total_change_color"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_total_change_color"
+			        }
+			      ]
+			    },
+			    "lpi_has_KIPs_theme": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.KIPs_theme": {
+			          "Target": {
+			            "Entity": "lpi.KIPs_theme"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.KIPs_theme"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_KIPs_theme"
+			        }
+			      ]
+			    },
+			    "lpi_has_measure": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.measure": {
+			          "Target": {
+			            "Entity": "lpi.measure"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.measure"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_measure"
+			        }
+			      ]
+			    },
+			    "lpi_has_min_LPI_theme": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.min_LPI_theme": {
+			          "Target": {
+			            "Entity": "lpi.min_LPI_theme"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.min_LPI_theme"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_min_LPI_theme"
+			        }
+			      ]
+			    },
+			    "lpi_has_total_decline_": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.total_decline_": {
+			          "Target": {
+			            "Entity": "lpi.total_decline_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.total_decline_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_total_decline_"
+			        }
+			      ]
+			    },
+			    "lpi_has_min_LPI": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.min_LPI": {
+			          "Target": {
+			            "Entity": "lpi.min_LPI"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.min_LPI"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_min_LPI"
+			        }
+			      ]
+			    },
+			    "lpi_has_total_changes": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.total_changes": {
+			          "Target": {
+			            "Entity": "lpi.total_changes"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.total_changes"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_total_changes"
+			        }
+			      ]
+			    },
+			    "lpi_has_CI_range": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.CI_range": {
+			          "Target": {
+			            "Entity": "lpi.CI_range"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.CI_range"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_CI_range"
+			        }
+			      ]
+			    },
+			    "lpi_has_worst_year": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.worst_year": {
+			          "Target": {
+			            "Entity": "lpi.worst_year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.worst_year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_worst_year"
+			        }
+			      ]
+			    },
+			    "lpi_has_YoY_change_": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.YoY_change_": {
+			          "Target": {
+			            "Entity": "lpi.YoY_change_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.YoY_change_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_YoY_change_"
+			        }
+			      ]
+			    },
+			    "lpi_has_trend": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.trend": {
+			          "Target": {
+			            "Entity": "lpi.trend"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.trend"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_trend"
+			        }
+			      ]
+			    },
+			    "lpi_has_overall_Change_": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.overall_Change_": {
+			          "Target": {
+			            "Entity": "lpi.overall_Change_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.overall_Change_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_overall_Change_"
+			        }
+			      ]
+			    },
+			    "lpi_has_current_LPI": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.current_LPI": {
+			          "Target": {
+			            "Entity": "lpi.current_LPI"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.current_LPI"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_current_LPI"
+			        }
+			      ]
+			    },
+			    "lpi_has_change_": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.change_": {
+			          "Target": {
+			            "Entity": "lpi.change_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.change_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_change_"
+			        }
+			      ]
+			    },
+			    "lpi_has_CI_high": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.CI_high": {
+			          "Target": {
+			            "Entity": "lpi.CI_high"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.CI_high"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_CI_highs"
+			        }
+			      ]
+			    },
+			    "lpi_has_CI_low": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.CI_low": {
+			          "Target": {
+			            "Entity": "lpi.CI_low"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.CI_low"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_CI_lows"
+			        }
+			      ]
+			    },
+			    "lpi_has_LPI_final": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.LPI_final": {
+			          "Target": {
+			            "Entity": "lpi.LPI_final"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.LPI_final"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_LPI_finals"
+			        }
+			      ]
+			    },
+			    "lpi_has_year": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.year": {
+			          "Target": {
+			            "Entity": "lpi.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_years"
+			        }
+			      ]
+			    },
+			    "lpi_has_category": {
+			      "Binding": {
+			        "ConceptualEntity": "LPI"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "lpi": {
+			          "Target": {
+			            "Entity": "lpi"
+			          }
+			        },
+			        "lpi.category": {
+			          "Target": {
+			            "Entity": "lpi.category"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "lpi"
+			            },
+			            "Object": {
+			              "Role": "lpi.category"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "lpis_have_categories"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

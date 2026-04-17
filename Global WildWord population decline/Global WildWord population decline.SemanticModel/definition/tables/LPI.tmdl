@@ -1,0 +1,223 @@
+table LPI
+	lineageTag: a537c7aa-de4b-48bf-b48f-10dab5d73093
+
+	measure 'Current LPI' =
+			
+			LASTNONBLANK(LPI[Year], AVERAGE(LPI[LPI_final]))
+		formatString: 0
+		lineageTag: 4239853e-9ead-4773-be8a-4ff009fdbf3c
+
+	measure 'overall_Change %' = ```
+			
+			VAR BaseYear =
+			    CALCULATE(
+			        AVERAGE(LPI[LPI_final]),
+			        LPI[Year] = 1970
+			    )
+			RETURN
+			DIVIDE(
+			    AVERAGE(LPI[LPI_final]) - BaseYear,
+			    BaseYear
+			) 
+			```
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 5c5da668-ce36-4563-86dc-f941588b0220
+
+	measure Trend =
+			
+			VAR FirstYearValue =
+			    CALCULATE(
+			        AVERAGE(LPI[Year]),
+			        FILTER(ALL('LPI'), 'LPI'[Year] = MIN('LPI'[Year]))
+			    )
+			
+			VAR LastYearValue =
+			    CALCULATE(
+			        AVERAGE(LPI[LPI_final]),
+			        FILTER(ALL(LPI), 'LPI'[Year]= MAX('LPI'[Year]))
+			    )
+			
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    LastYearValue < FirstYearValue, "Declining 📉",
+			    LastYearValue > FirstYearValue, "Growing 📈",
+			    "Stable"
+			)
+		lineageTag: d590d574-c5a3-45de-94c4-29de73545e88
+
+	measure 'YoY Change %' =
+			
+			VAR PrevYear =
+			    CALCULATE(
+			        AVERAGE('LPI'[LPI_final]),
+			        FILTER(
+			            ALL('LPI'),
+			            'LPI'[Year] = MAX('LPI'[Year]) - 1
+			        )
+			    )
+			RETURN
+			DIVIDE(
+			    AVERAGE('LPI'[LPI_final]) - PrevYear,
+			    PrevYear
+			)
+		lineageTag: 33bcaa25-c6f1-4633-a235-84ce8bb66ec7
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Worst Year' =
+			
+			VAR WorstChange =
+			    MINX(
+			        ALL('LPI'[Year]),
+			        [YoY Change %]
+			    )
+			RETURN
+			CALCULATE(
+			    MAX('LPI'[Year]),
+			    FILTER(
+			        ALL('LPI'),
+			        [YoY Change %] = WorstChange
+			    )
+			)
+		formatString: 0
+		lineageTag: 8ce596f4-46ec-4823-9449-6defa93bc5f0
+
+	measure 'CI Range' =
+			
+			AVERAGE('LPI'[CI_high]) - AVERAGE('LPI'[CI_low])
+		lineageTag: b731c014-81d8-4d15-9ffc-63b696a8dbe2
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Changes' = AVERAGE('LPI'[LPI_final])* -1
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: e89d14f4-f598-4cf7-a937-8a7df747090d
+
+	measure 'Min LPI' = MIN('LPI'[LPI_final])
+		lineageTag: 11b7cfd3-f7b4-4e67-b97c-87ff2691244b
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Decline %' =
+			
+			(1 - [Current LPI]) * 100
+		formatString: 0
+		lineageTag: 1d492e90-2a6a-4e67-95c2-7031d2fe6c99
+
+	measure 'Min LPI theme' = DaxLib.SVG.Color.Hex.Interpolate("#FF0000", "#FF00FF", 0.5)
+		lineageTag: e63a5063-84c6-4e46-8005-62aef4fff91b
+
+	measure Measure
+		lineageTag: 63bcce8d-316f-46f9-9bdf-ece7c6da25c8
+
+		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
+
+	measure 'KIPs Theme' = EvaluationContext.Colour.Hex.LinearTheme("#5b8e7d", 2, 7, 0.5)
+		lineageTag: d2f8b179-6c40-43d0-a435-0705082682b9
+
+	measure 'Total Change Color' =
+			
+			VAR Change = [Total Changes]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    Change < 0, "#D64545",     -- piros
+			    Change > 0, "#2E8B57",     -- zöld
+			    "#808080"                  -- szürke
+			)
+		lineageTag: e00ac560-f3df-404a-9106-5245c657ad0e
+
+	measure 'Change Color' =
+			
+			VAR Change = [overall_Change %]
+			RETURN
+			SWITCH(
+			    TRUE(),
+			    Change < 0, "#D64545",     -- piros
+			    Change > 0, "#2E8B57",     -- zöld
+			    "#808080"                  -- szürke
+			)
+		lineageTag: 2f4f661a-cb02-4a55-b9f4-dfe5c2fe19b3
+
+	measure 'Trend Color' =
+			
+			SWITCH(
+			    [Trend],
+			    "Declining 📉", "#D64545",   -- piros
+			    "Growing 📈", "#2E8B57",     -- zöld
+			    "Stable", "#808080",      -- szürke
+			    "#000000"
+			)
+		lineageTag: 18b04b76-1bfb-4b8a-bef3-ec60a99614e3
+
+	column Category
+		dataType: string
+		lineageTag: 21d3739b-269e-4afc-9325-27705730c70e
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 562911f3-10c5-4337-a758-9e0d5df29264
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column LPI_final
+		dataType: double
+		lineageTag: 24490c5a-b27a-44d9-a03b-52e4fb790f5e
+		summarizeBy: sum
+		sourceColumn: LPI_final
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CI_low
+		dataType: double
+		lineageTag: b5ea8a9d-56e6-4379-9458-180389922336
+		summarizeBy: sum
+		sourceColumn: CI_low
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CI_high
+		dataType: double
+		lineageTag: b04ec07e-9871-4856-bbc7-ba08c07b1387
+		summarizeBy: sum
+		sourceColumn: CI_high
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Change %' =
+			
+			([LPI_final] - 1) * 100
+		lineageTag: f98db219-3bfa-4b55-8d49-c46983d6a6a2
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition LPI = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\Uer\Downloads\LPI 2024.xlsx"), null, true),
+				    LPI_Sheet = Source{[Item="LPI",Kind="Sheet"]}[Data],
+				    #"Promoted Headers" = Table.PromoteHeaders(LPI_Sheet, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Category", type text}, {"Year", Int64.Type}, {"LPI_final", type number}, {"CI_low", type number}, {"CI_high", type number}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

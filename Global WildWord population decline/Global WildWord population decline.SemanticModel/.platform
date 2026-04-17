@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Global WildWord population decline"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4ee45f44-5ec6-49a5-856f-4ca27d5afe55"
+  }
+}
